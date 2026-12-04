@@ -1,16 +1,37 @@
-## Hi there 👋
 
-<!--
-**Sujeet-Kumar-cse/Sujeet-Kumar-cse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sujeet Kumar 👋
 
-Here are some ideas to get you started:
+### Diploma CSE Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a Diploma Computer Science Engineering student at Kashi Institute of Technology, Varanasi.
+
+I am interested in technology, programming, and web development. I am currently learning C Programming and HTML while improving my problem-solving skills.
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing Diploma in Computer Science Engineering
+- 🌱 Currently learning C Programming and HTML
+- 💻 Interested in Software Development
+- 🌐 Managing my own technology blog, aaspasstech.com
+- 🎯 My goal is to become a Software Developer
+
+## 🛠️ Technologies I Am Learning
+
+- C Programming
+- HTML
+
+## 📂 My Projects
+
+- [C Programming Practice](https://github.com/Sujeet-Kumar-cse/c-programming-practice)
+
+## 🌐 My Website
+
+- [aaspasstech.com](https://aaspasstech.com)
+
+## 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/sujeet-kumar-cse/)
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
